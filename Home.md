@@ -5,20 +5,18 @@ The RPi-Tracker software combines a Raspberry Pi and [BU-353 USB GPS](http://sto
 # Overview
 The RPi-Tracker software is designed to make the Raspberry Pi mimic a wireless hotpot or [Access Point](https://en.wikipedia.org/wiki/Wireless_access_point) (**AP**). This allows the RPi to communicate directly with a cell phone, notebook, or laptop. The user interface is a webpage served by the RPi. Simply connect to the RPi as you would to any wireless hotspot and bring up this URL in your browser: `http://192.168.42.1`
 
-The RPi-Tracker can be used as a stand-alone tracking device, but it was designed to work with [Crumb Share](http://crumbshare.com/). Files can be uploaded to [your Crumb Share account](http://crumbshare.net/createaccount) manually or the device can sync up automatically. In order to sync automatically, the tracker needs to connect to the internet. The easiest way to do that is to switch the RPi's WiFi from access point (AP) mode back into a normal wireless client mode. 
+The RPi-Tracker can be used as a stand-alone tracking device, but it was designed to work with [Crumb Share](http://crumbshare.com/). Files can be uploaded to [your Crumb Share account](http://crumbshare.net/createaccount) manually or the device can sync up automatically. In order to sync automatically, the tracker needs to connect to the internet. The easiest way to do that is to switch the RPi's WiFi from access point (AP) mode back into a normal wireless client mode to connect it to a local WiFi hotspot. 
 
 Switching between AP mode to wireless client mode and back is complicated and can lead to connectivity issues. This guide walks though several ways to import data into your Crumb Share account and how to recover if your device becomes 'stuck' in WiFi client mode.
 
 ## Connecting to the RPi-Tracker
-By default the RPi-Tracker will be configured as a WiFi access point. The hotspot will have the name (SSID) of `Pi_AP' with a password of `raspberry`. You can connect a cell phone, tablet, or computer to it just as you would any other WiFi hotspot. 
+By default the RPi-Tracker will be configured as a WiFi access point. The hotspot will have the name (SSID) of `Pi_AP` with a password of `raspberry`. You can connect a cell phone, tablet, or computer to it just as you would any other WiFi hotspot. 
 
 Once connected, open a web browser on your device and navigate to this URL: `http://192.168.42.1`
 
 The RPi-Tracker will serve the User Interface as a page within the browser. You can now configure your device settings, download log files, and monitor the debug window to ensure the device is working normally. When connected, you won't have any internet access as the the RPi-Tracker is acting as a router, but does not have any internet connectivity. 
 
-The user interface is composed of four tabs: *Log Files*, *Settings*, *WiFi*, and *Debug*. The *Log Files* tab allows you to download the log files the RPi-Tracker stored on its local disk. The *Settings* tab allows you to configure the various device settings. The *WiFi* tab allows you to control the devices WiFi settings. 
-
-The *Debug* tab displays the devices debug log. This tab is refreshed every 10 seconds and displays the last 50 lines of the devices debug log. If you have trouble with your device, this is the first place to check for error messages.
+The user interface is composed of four tabs: *Log Files*, *Settings*, *WiFi*, and *Debug*. The *Log Files* tab allows you to download the log files the RPi-Tracker stored on its local disk. The *Settings* tab allows you to configure the various device settings. The *WiFi* tab allows you to control the devices WiFi settings. The *Debug* tab displays the devices debug log. This tab is refreshed every 10 seconds and displays the last 50 lines of the devices debug log. If you have trouble with your device, this is the first place to check for error messages.
 
 # Manually Uploading Files
 The best way to ensure the RPi's WiFi never gets 'stuck' is to leave it in AP mode, manually download your log files from the device, and then manually upload those files to your Crumb Share account. You can always fall back to this method if the RPi has trouble connecting to your local WiFi hotspot. 
