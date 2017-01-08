@@ -1,6 +1,6 @@
 ![RPi-Tracker](http://crumbshare.net/images/rpi-tracker.jpg)
 
-The RPi-Tracker software combines a Raspberry Pi and [BU-353 USB GPS](http://store.rpiovn.com/index.php/product/globalsat-bu-353-s4-usb-gps-receiver-black/) to create a simple tracking device. This can run as a stand-alone tracking device that produces log files in GeoJSON, GPX, and KML formats. It can also automatically sync with the [Crumb Share](http://crumbshare.com/) service for easy uploading and sharing of track data. The RPi-Tracker was developed in conjunction with Crumb Share in order to make it easy for travelers to share their adventures.
+The RPi-Tracker software combines a Raspberry Pi and a [BU-353 USB GPS](http://store.rpiovn.com/index.php/product/globalsat-bu-353-s4-usb-gps-receiver-black/) to create a simple tracking device. This can run as a stand-alone tracking device that produces log files in GeoJSON, GPX, and KML formats. It can also automatically sync with the [Crumb Share](http://crumbshare.com/) service for easy uploading and sharing of track data. The RPi-Tracker was developed in conjunction with Crumb Share in order to make it easy for travelers to share their adventures.
 
 # Overview
 The RPi-Tracker software is designed to make the Raspberry Pi mimic a wireless hotpot or [Access Point](https://en.wikipedia.org/wiki/Wireless_access_point) (**AP**). This allows the RPi to communicate directly with a cell phone, notebook, or laptop. The user interface is a webpage served by the RPi. Simply connect to the RPi as you would to any wireless hotspot and bring up this URL in your browser: `http://192.168.42.1`
@@ -28,8 +28,11 @@ With the RPi-Tracker WiFi configured for AP mode, open the user interface in you
 
 ![RPi-Tracker UI - Log Files Tab](http://crumbshare.net/images/rpi-tracker-UI-log-files.JPG)
 
+## Uploading Log Files to Crumb Share
+With the *GeoJSON Point with Timestamp* file downloaded to your device, log into [your Crumb Share account](http://crumbshare.net/createaccount). Navigate to the *Data Files* view. Click on the *Upload Log File* button in order to upload your log file. Once uploaded, the file will appear in your *Data File Library*.
 
-* Uploading to Crumb Share
+![Crumb Share Data Library](http://crumbshare.net/images/crumbshare-manual-upload.JPG)
+
 * Managing data files
 
 # Methods for Configuring WiFi
