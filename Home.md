@@ -65,9 +65,9 @@ Keep in mind that capital and lower space characters are treated differently. Th
 
 After filling out the information, check the *Wireless Client* checkbox to switch the RPi-Tracker into WiFi client mode. Finally, click the *Save Settings* button to save your changes and reboot the device. 
 
-Once the RPi-Tracker reboots, it will attempt to connect to the wireless router. You can access the RPi-Tracker user interace by opening a web browser and navigating to `http://<your ip>`, where `<your ip>` represents the IP address assigned to the RPi-Tracker by the wirless router.
+Once the RPi-Tracker reboots, it will attempt to connect to the wireless router. You can access the RPi-Tracker user interface by opening a web browser and navigating to `http://<your ip>`, where `<your ip>` represents the IP address assigned to the RPi-Tracker by the wireless router.
 
-This is the most complicated part of settings up your RPi-Tracker. Once you have successfully setup your device, you will be able to seemlessly switch between AP and WiFi client modes by checking the appropriate checkbox in the *WiFi* tab and clicking the *Save Settings* button.
+This is the most complicated part of settings up your RPi-Tracker. Once you have successfully setup your device, you will be able to seamlessly switch between AP and WiFi client modes by checking the appropriate checkbox in the *WiFi* tab and clicking the *Save Settings* button.
 
 
 ## Synchronizing with Crumb Share
