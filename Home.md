@@ -75,6 +75,7 @@ With the RPi-Tracker in WiFi client mode, with access to the internet, navigate 
 
 Once set up correctly with the User ID, click the *Sync Files* button and the RPi-Tracker will go to work synchronizing with the Crumb Share server. A status window will appear, allowing you to track progress as the device synchronizes. This can take several minutes. A *Sync Complete* message will be displayed when done.
 
+![](http://crumbshare.net/images/rpi-tracker-syncing-files.JPG)
 
 # Switching Back to AP Mode
 The simplest way to switch the RPi-Tracker back into AP mode is to check the *Access Point* checkbox in the *WiFi* tab, then click the *Save Settings* button to reboot the device. Once the RPi-Tracker moves out of range of its WiFi hotspot, you'll lose the ability to communicate with it. For this reason, it's generally best to leave the device in AP mode unless synchronizing with Crumb Share, then switch it back to AP mode when synchronization is complete. 
@@ -117,6 +118,6 @@ If you [purchase your RPi-Tracker through the Crumb Share Store](http://store.cr
 If you have access to a monitor, keyboard, and mouse, it is possible to configure the WiFi using the graphical desktop as illustrated in [this guide](https://www.raspberrypi.org/documentation/configuration/wireless/). The Raspberry Pi has an HDMI port which will work with any HDMI capable monitor. [This mini keyboard with integrated touch pad](http://store.rpiovn.com/index.php/product/gear-head-usb-mini-smart-touch-touchpad-keyboard/) works well on the Raspberry Pi, but a regular USB keyboard and mouse will work as well. 
 
 
-# Custom AP mode configuration
+# Custom AP Configuration
 * Useful if you have than one device, 
 * or near other wifi hotspots trying to broadcast on the same channel
