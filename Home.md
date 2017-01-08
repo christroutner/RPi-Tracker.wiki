@@ -117,24 +117,6 @@ If you [purchase your RPi-Tracker through the Crumb Share Store](http://store.cr
 If you have access to a monitor, keyboard, and mouse, it is possible to configure the WiFi using the graphical desktop as illustrated in [this guide](https://www.raspberrypi.org/documentation/configuration/wireless/). The Raspberry Pi has an HDMI port which will work with any HDMI capable monitor. [This mini keyboard with integrated touch pad](http://store.rpiovn.com/index.php/product/gear-head-usb-mini-smart-touch-touchpad-keyboard/) works well on the Raspberry Pi, but a regular USB keyboard and mouse will work as well. 
 
 
-
-
-
-
-
-
-
-
-* Software configuration using the UI
-  * Once connected to WiFi, will remember the correct settings.
-  * Easy to switch back and forth once it's set up.
-  * May get stuck during setup
-
-# Methods for getting device back into AP mode (to try wifi setup again)
-* Reboot three times to get back to AP mode
-* Jumper for AP mode
-* Monitor, keyboard, mouse
-
 # Custom AP mode configuration
 * Useful if you have than one device, 
 * or near other wifi hotspots trying to broadcast on the same channel
