@@ -84,11 +84,32 @@ When in the field, it's best to check the *Debug* tab in the user interface page
 This section lists the different ways to get the RPi-Tracker back into AP mode if using the user interface is not an option.
 
 ## Reset by Power Cycling
-After switching the RPi-Tracker into WiFi client mode, a power cycle counter is created. When accessing the user interface you will be presented with a message as to weather you'd like to permanently keep the settings. If the device is rebooted three times without pressing the 'OK' button on this message, the original AP settings will be restored. 
+After switching the RPi-Tracker into WiFi client mode, a power cycle counter is created. When accessing the user interface you will be presented with a message as to weather you'd like to permanently keep the WiFi settings. If the device is rebooted three times without pressing the 'OK' button on this message, the original AP settings will be restored. 
 
 This makes a convenient way to get the RPi-Tracker back into AP mode. Simply apply power, give the device about 30 seconds to boot up, then disconnect power. Do this three times and the device should go back into AP mode. This is the easiest way to recover if the device gets stuck in WiFi client mode and fails to connect to the WiFi router.
 
+![](http://crumbshare.net/images/rpi-tracker-wifi-confirmation.JPG)
+
 ## Reset by Jumper
+A simple jumper placed between GPIO pin 21 and the ground pin will reset the device into AP mode when the device is powered up. These are the last two pins on the GPIO header. By enabling the *AP Mode via Jumper* feature, you can switch your RPi-Tracker back into AP mode with factory-default settings. The instructions below are also listed in the [gpio Readme](https://github.com/christroutner/RPi-Tracker/tree/master/gpio).
+
+To enable this feature, do the following:
+
+1. Copy the file `gpio/rpi-tracker.dtb` to the `/boot/overlays` directory
+
+2. Add this line to the file `/boot/config.txt`:
+`device_tree_overlay=overlays/rpi-tracker.dtb`
+
+3. To test the GPIO, run the file `gpio/readGPIO21.js` with node. It will read the pin and display its value on the console. You can toggle the pin state by jumpering GPIO21 to the ground pin (right next to it).
+
+4. Open the `assets/server_settings.json` file. Set the field `internalPullupConfigured` to "true". Remember to use quotes ("") around true.
+
+The RPi will now boot into AP mode when the jumper connects GPIO pin 21 to ground.
+
+This image illustrates where GPIO pin 21 is located:
+![RPi GPIO Pin Map](http://crumbshare.net/images/pin-map.jpg)
+
+If you [purchase your RPi-Tracker through the Crumb Share Store](http://store.crumbshare.com/crumb-share-device/), it will come with a jumper attached to the GPIO pin header for you to use. If you don't have a jumper handy, it is possible (though not recommended) to temporarily jumper the pins during boot-up with the head of a flat-head screwdriver or any handy piece of metal.
 
 ## Reset with Monitor, Keyboard, and Mouse
 If you have access to a monitor, keyboard, and mouse, it is possible to configure the WiFi using the graphical desktop as illustrated in [this guide](https://www.raspberrypi.org/documentation/configuration/wireless/). The Raspberry Pi has an HDMI port which will work with any HDMI capable monitor. [This mini keyboard with integrated touch pad](http://store.rpiovn.com/index.php/product/gear-head-usb-mini-smart-touch-touchpad-keyboard/) works well on the Raspberry Pi, but a regular USB keyboard and mouse will work as well. 
