@@ -71,7 +71,7 @@ This is the most complicated part of settings up your RPi-Tracker. Once you have
 
 
 ## Synchronizing with Crumb Share
-With the RPi-Tracker in WiFi client mode, with access to the internet, navigate to the user interface page in your web browser. Open the *Settings* tab. Fill in the *User ID* text box with the User ID that was emailed to you after [signing up for a Crumb Share account](http://crumbshare.net/createaccount). If this is the first time you have added your User ID, you'll need to first click the *Save Settings* button, which will reboot the device. 
+With the RPi-Tracker in WiFi client mode, with access to the internet, navigate to the user interface page in your web browser. Open the *Settings* tab. Fill in the *User ID* text box with the User ID that was emailed to you after [signing up for a Crumb Share account](http://crumbshare.net/createaccount). If this is the first time you have added your User ID, you'll need to click the *Save Settings* button, which will reboot the device. 
 
 Once set up correctly with the User ID, click the *Sync Files* button and the RPi-Tracker will go to work synchronizing with the Crumb Share server. A status window will appear, allowing you to track progress as the device synchronizes. This can take several minutes. A *Sync Complete* message will be displayed when done.
 
