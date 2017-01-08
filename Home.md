@@ -62,13 +62,31 @@ Keep in mind that capital and lower space characters are treated differently. Th
 
 After filling out the information, check the *Wireless Client* checkbox to switch the RPi-Tracker into WiFi client mode. Finally, click the *Save Settings* button to save your changes and reboot the device. 
 
-Once the RPi-Tracker reboots, it will attempt to connect to the wireless router. You can access the RPi-Tracker user interace by opening a web browser and navigating to `http://<your ip>`, where <your ip> represents the IP address assigned to the RPi-Tracker by the wirless router.
+Once the RPi-Tracker reboots, it will attempt to connect to the wireless router. You can access the RPi-Tracker user interace by opening a web browser and navigating to `http://<your ip>`, where `<your ip>` represents the IP address assigned to the RPi-Tracker by the wirless router.
 
 This is the most complicated part of settings up your RPi-Tracker. Once you have successfully setup your device, you will be able to seemlessly switch between AP and WiFi clint modes by checking the appropriate checkbox in the *WiFi* tab and clicking the *Save Settings* button.
 
 
-##Synchronizing with Crumb Share
+## Synchronizing with Crumb Share
 With the RPi-Tracker in WiFi client mode, with access to the internet, navigate to the user interface page in your web browser. Open the *Settings* tab. Fill in the *User ID* text box with the User ID that was emailed to you after [signing up for a Crumb Share account](http://crumbshare.net/createaccount). If this is the first time you have added your User ID, you'll need to first click the *Save Settings* button, which will reboot the device. 
+
+Once set up correctly with the User ID, click the *Sync Files* button and the RPi-Traccker will go to work synchronizing with the Crumb Share server. A status window will appear, allowing you to track progress as the device synchronizes. This can take several minutes. A *Sync Complete* message will be displayed when done.
+
+
+# Switching Back to AP Mode
+The simplest way to switch the RPi-Tracker back into AP mode is to check the *Access Point* checkbox in the *WiFi* tab, then click the *Save Settings* button to reboot the device. Once the RPi-Tracker moves out of range of its WiFi hotspot, you'll lose the ability to communicate with it. For this reason, it's generally best to leave the device in AP mode unless synchronizing with Crumb Share. When in the field, it's best to check the *Debug* tab in the user interface page to ensure the device is logging data correctly, before setting out on your adventure. 
+
+This section lists the different way to get the RPi-Tracker back into AP mode if using the user interface is not an option.
+
+
+
+
+
+
+
+
+
+
 
 * Software configuration using the UI
   * Once connected to WiFi, will remember the correct settings.
