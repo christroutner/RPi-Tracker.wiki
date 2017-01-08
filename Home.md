@@ -91,7 +91,9 @@ This makes a convenient way to get the RPi-Tracker back into AP mode. Simply app
 ![](http://crumbshare.net/images/rpi-tracker-wifi-confirmation.JPG)
 
 ## Reset by Jumper
-A simple jumper placed between GPIO pin 21 and the ground pin will reset the device into AP mode when the device is powered up. These are the last two pins on the GPIO header. By enabling the *AP Mode via Jumper* feature, you can switch your RPi-Tracker back into AP mode with factory-default settings. The instructions below are also listed in the [gpio Readme](https://github.com/christroutner/RPi-Tracker/tree/master/gpio).
+A simple jumper placed between GPIO pin 21 and the ground pin can be used to reset the device into AP mode on boot up. These are the last two pins on the GPIO header. By enabling the *AP Mode via Jumper* feature, you can switch your RPi-Tracker back into AP mode with factory-default settings. 
+
+To enable this feature, some additional setup needs to be performed. The instructions below are also listed in the [gpio Readme](https://github.com/christroutner/RPi-Tracker/tree/master/gpio).
 
 To enable this feature, do the following:
 
@@ -109,7 +111,7 @@ The RPi will now boot into AP mode when the jumper connects GPIO pin 21 to groun
 This image illustrates where GPIO pin 21 is located:
 ![RPi GPIO Pin Map](http://crumbshare.net/images/pin-map.jpg)
 
-If you [purchase your RPi-Tracker through the Crumb Share Store](http://store.crumbshare.com/crumb-share-device/), it will come with a jumper attached to the GPIO pin header for you to use. If you don't have a jumper handy, it is possible (though not recommended) to temporarily jumper the pins during boot-up with the head of a flat-head screwdriver or any handy piece of metal.
+If you [purchase your RPi-Tracker through the Crumb Share Store](http://store.crumbshare.com/crumb-share-device/), this feature will be setup and the device will come with a jumper attached to the GPIO pin header for you to use. If you don't have a jumper handy, it is possible (though not recommended) to temporarily jumper the pins during boot-up with the head of a flat-head screwdriver or any handy piece of metal.
 
 ## Reset with Monitor, Keyboard, and Mouse
 If you have access to a monitor, keyboard, and mouse, it is possible to configure the WiFi using the graphical desktop as illustrated in [this guide](https://www.raspberrypi.org/documentation/configuration/wireless/). The Raspberry Pi has an HDMI port which will work with any HDMI capable monitor. [This mini keyboard with integrated touch pad](http://store.rpiovn.com/index.php/product/gear-head-usb-mini-smart-touch-touchpad-keyboard/) works well on the Raspberry Pi, but a regular USB keyboard and mouse will work as well. 
