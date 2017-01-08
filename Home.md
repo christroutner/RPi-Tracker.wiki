@@ -29,13 +29,22 @@ With the RPi-Tracker WiFi configured for AP mode, open the user interface in you
 ![RPi-Tracker UI - Log Files Tab](http://crumbshare.net/images/rpi-tracker-UI-log-files.JPG)
 
 ## Uploading Log Files to Crumb Share
-With the *GeoJSON Point with Timestamp* file downloaded to your device, log into [your Crumb Share account](http://crumbshare.net/createaccount). Navigate to the *Data Files* view. Click on the *Upload Log File* button in order to upload your log file. Once uploaded, the file will appear in your *Data File Library*.
+With the *GeoJSON Point with Timestamp* file downloaded to your computer or phone, log into [your Crumb Share account](http://crumbshare.net/createaccount). Navigate to the *Data Files* view. Click on the *Upload Log File* button in order to upload your log file. Once uploaded, the file will appear in your *Data File Library*.
 
 ![Crumb Share Data Library](http://crumbshare.net/images/crumbshare-manual-upload.JPG)
 
-* Managing data files
+## Managing data files
+All of the daily data files uploaded to your Crumb Share account are listed in the *Data File Library*. Clicking on the date link for a log file will bring up a Google Map and overlay the data stored in that log file. This providdes a quick, easy way to view the data stored in each daily log file.
 
-# Methods for Configuring WiFi
+You can also download log files in various file formats or delete log files you no longer want.
+
+## Exporting Log File to Google Maps
+Weather or not you choose to use the Crumb Share service, it's possible to upload your breadcrumb trails to Google Maps using their [create map feature]https://www.google.com/maps/d/mp?hl=en&authuser=0&state=create feature. Google Maps works with KML format data files. You can download log files in *KML Line String* format from your Crumb Share *Data Library* or directly from the RPi-Tracker device.
+
+
+# Configuring the WiFi Internet Connection
+The *WiFi* tab on the RPi-Tracker contains the user interface to configure your device to connect to the internet via a local WiFi hotspot. 
+
 * Software configuration using the UI
   * Once connected to WiFi, will remember the correct settings.
   * Easy to switch back and forth once it's set up.
