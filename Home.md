@@ -43,7 +43,7 @@ Weather or not you choose to use the Crumb Share service, it's possible to uploa
 
 
 # Configuring the WiFi Internet Connection
-The *WiFi* tab on the RPi-Tracker user interface contains the controls to configure your device to connect to the internet via a local WiFi hotspot. Once the device switches from AP mode to WiFi client mode, you will no longer be able to connect to it directly. The RPi-Tracker will be assigned an IP address by the wireless router, just as a cell phone or computer would.
+The *WiFi* tab on the RPi-Tracker user interface contains the controls to configure your device to connect to the internet via a local WiFi hotspot. Once the device switches from AP mode to WiFi client mode, you will no longer be able to connect to it directly. The RPi-Tracker will be assigned an IP address by the wireless router, just as a cell phone or computer would be.
 
 ![RPi-Tracker WiFi Configuration](http://crumbshare.net/images/rpi-tracker-UI-wifi-client.JPG)
 
