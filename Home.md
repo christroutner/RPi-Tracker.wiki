@@ -48,7 +48,7 @@ The *WiFi* tab on the RPi-Tracker user interface contains the controls to config
 ![RPi-Tracker WiFi Configuration](http://crumbshare.net/images/rpi-tracker-UI-wifi-client.JPG)
 
 ## WARNING: Technical Knowledge Required
-You will need to be able to retrieve the IP address from the router in order to communicate with the RPi-Tracker. The exact method for retrieving the IP address assigned to the RPi-Tracker is slightly different for each router manufacturer. [This guide](http://www.howtogeek.com/233952/how-to-find-your-routers-ip-address-on-any-computer-smartphone-or-tablet/) shows how to find the IP address of your router, in order to access the routers web-based setup page. [This guide](http://www.howtogeek.com/168379/10-useful-options-you-can-configure-in-your-routers-web-interface/) shows how to access the router's web-based setup page and use it to find the IP address assigned to the RPi-Tracker.
+You will need to be able to retrieve the IP address from the router in order to communicate with the RPi-Tracker. The exact method for retrieving the IP address assigned to the RPi-Tracker is slightly different for each router manufacturer. [This guide](http://www.howtogeek.com/233952/how-to-find-your-routers-ip-address-on-any-computer-smartphone-or-tablet/) shows how to find the IP address of your router. [This guide](http://www.howtogeek.com/168379/10-useful-options-you-can-configure-in-your-routers-web-interface/) shows how to access the router's web-based setup page and use it to find the IP address assigned to the RPi-Tracker.
 
 If your device has trouble connecting to the WiFi router, it will get stuck in WiFi client mode. You'll need to switch it back to AP mode using one of the methods listed below.
 
