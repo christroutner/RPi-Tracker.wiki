@@ -14,7 +14,7 @@ By default the RPi-Tracker will be configured as a WiFi access point. The hotspo
 
 Once connected, open a web browser on your device and navigate to this URL: `http://192.168.42.1`
 
-The RPi-Tracker will serve the User Interface as a page within the browser. You can now configure your device settings, download log files, and monitor the debug window to ensure the device is working normally. When connected, you won't have any internet access as the the RPi-Tracker is acting as a router, but does not have any internet connectivity. 
+The RPi-Tracker will serve the **User Interface** as a page within the browser. You can now configure your device settings, download log files, and monitor the debug window to ensure the device is working normally. When connected, you won't have any internet access as the the RPi-Tracker is acting as a router, but does not have any internet connectivity. 
 
 ![RPi-Tracker User Interface Tabs](http://crumbshare.net/images/rpi-tracker-tabs.JPG)
 
