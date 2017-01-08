@@ -121,3 +121,5 @@ If you have access to a monitor, keyboard, and mouse, it is possible to configur
 # Custom AP Configuration
 * Useful if you have than one device, 
 * or near other wifi hotspots trying to broadcast on the same channel
+
+![](http://crumbshare.net/images/rpi-tracker-UI-wifi-ap.JPG)
