@@ -43,7 +43,32 @@ Weather or not you choose to use the Crumb Share service, it's possible to uploa
 
 
 # Configuring the WiFi Internet Connection
-The *WiFi* tab on the RPi-Tracker contains the user interface to configure your device to connect to the internet via a local WiFi hotspot. 
+The *WiFi* tab on the RPi-Tracker contains the user interface to configure your device to connect to the internet via a local WiFi hotspot. Once the device switches from AP mode to WiFi client mode, you will no longer be able to connect to it directly. The RPi-Tracker will be assigned an IP address by the wireless router, just as a cell phone or computer would.
+
+![RPi-Tracker WiFi Configuration](http://crumbshare.net/images/rpi-tracker-UI-wifi-client.JPG)
+
+## WARNING: Technical Knowledge Required
+You will need to be able to retrieve the IP address from the router in order to communicate with the RPi-Tracker. The exact method for retrieving the IP address assigned to the RPi-Tracker is slightly different for each router manufacturer. [This guide](http://www.howtogeek.com/233952/how-to-find-your-routers-ip-address-on-any-computer-smartphone-or-tablet/) shows how to find the IP address of your router, in order to access the routers web-based setup page. [This guide](http://www.howtogeek.com/168379/10-useful-options-you-can-configure-in-your-routers-web-interface/) shows how to access the router's web-based setup page and use it to find the IP address assigned to the RPi-Tracker.
+
+If your device has trouble connecting to the WiFi router, it will get stuck in WiFi client mode. You'll need to switch it back to AP mode using one of the methods listed below.
+
+## Configuring WiFi Client Mode
+In the *WiFi* tab, click on the *WiFi Client Settings* panel to expand it. You'll need three piece of information to successfully connect the RPi-Tracker to a WiFi router:
+1. The name of hte WiFi hotspot, the SSID.
+2. The password, the PSK.
+3. The encryption type (usually WPA-PSK)
+
+Keep in mind that capital and lower space characters are treated differently. The RPi-Tracker will remember the WiFi settings. If you need to make changes, select the WiFi hotspot name from the *Saved Settings* drop down box.
+
+After filling out the information, check the *Wireless Client* checkbox to switch the RPi-Tracker into WiFi client mode. Finally, click the *Save Settings* button to save your changes and reboot the device. 
+
+Once the RPi-Tracker reboots, it will attempt to connect to the wireless router. You can access the RPi-Tracker user interace by opening a web browser and navigating to `http://<your ip>`, where <your ip> represents the IP address assigned to the RPi-Tracker by the wirless router.
+
+This is the most complicated part of settings up your RPi-Tracker. Once you have successfully setup your device, you will be able to seemlessly switch between AP and WiFi clint modes by checking the appropriate checkbox in the *WiFi* tab and clicking the *Save Settings* button.
+
+
+##Synchronizing with Crumb Share
+With the RPi-Tracker in WiFi client mode, with access to the internet, navigate to the user interface page in your web browser. Open the *Settings* tab. Fill in the *User ID* text box with the User ID that was emailed to you after [signing up for a Crumb Share account](http://crumbshare.net/createaccount). If this is the first time you have added your User ID, you'll need to first click the *Save Settings* button, which will reboot the device. 
 
 * Software configuration using the UI
   * Once connected to WiFi, will remember the correct settings.
