@@ -86,7 +86,7 @@ This section lists the different ways to get the RPi-Tracker back into AP mode i
 ## Reset by Power Cycling
 After switching the RPi-Tracker into WiFi client mode, a power cycle counter is created. When accessing the user interface you will be presented with a message as to weather you'd like to permanently keep the WiFi settings. If the device is rebooted three times without pressing the 'OK' button on this message, the original AP settings will be restored. 
 
-This makes a convenient way to get the RPi-Tracker back into AP mode. Simply apply power, give the device about 30 seconds to boot up, then disconnect power. Do this three times and the device should go back into AP mode. This is the easiest way to recover if the device gets stuck in WiFi client mode and fails to connect to the WiFi router.
+This makes a convenient way to get the RPi-Tracker back into AP mode. Simply apply power, give the device about 30 seconds to boot up, then disconnect power. Do this three times and the device will go back into AP mode. This is the easiest way to recover if the device gets stuck in WiFi client mode and fails to connect to the WiFi router.
 
 ![](http://crumbshare.net/images/rpi-tracker-wifi-confirmation.JPG)
 
