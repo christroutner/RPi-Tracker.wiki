@@ -34,16 +34,16 @@ With the *GeoJSON Point with Timestamp* file downloaded to your computer or phon
 ![Crumb Share Data Library](http://crumbshare.net/images/crumbshare-manual-upload.JPG)
 
 ## Managing data files
-All of the daily data files uploaded to your Crumb Share account are listed in the *Data File Library*. Clicking on the date link for a log file will bring up a Google Map and overlay the data stored in that log file. This providdes a quick, easy way to view the data stored in each daily log file.
+All of the daily data files uploaded to your Crumb Share account are listed in the *Data File Library*. Clicking on the date link for a log file will bring up a Google Map and overlay the data stored in that log file. This provides a quick, easy way to view the data stored in each daily log file.
 
 You can also download log files in various file formats or delete log files you no longer want.
 
 ## Exporting Log File to Google Maps
-Weather or not you choose to use the Crumb Share service, it's possible to upload your breadcrumb trails to Google Maps using their [create map feature]https://www.google.com/maps/d/mp?hl=en&authuser=0&state=create feature. Google Maps works with KML format data files. You can download log files in *KML Line String* format from your Crumb Share *Data Library* or directly from the RPi-Tracker device.
+Weather or not you choose to use the Crumb Share service, it's possible to upload your breadcrumb trails to Google Maps using their [create map feature](https://www.google.com/maps/d/mp?hl=en&authuser=0&state=create). Google Maps works with KML format data files. You can download log files in *KML Line String* format from your Crumb Share *Data Library* or directly from the RPi-Tracker device.
 
 
 # Configuring the WiFi Internet Connection
-The *WiFi* tab on the RPi-Tracker contains the user interface to configure your device to connect to the internet via a local WiFi hotspot. Once the device switches from AP mode to WiFi client mode, you will no longer be able to connect to it directly. The RPi-Tracker will be assigned an IP address by the wireless router, just as a cell phone or computer would.
+The *WiFi* tab on the RPi-Tracker user interface contains then controls to configure your device to connect to the internet via a local WiFi hotspot. Once the device switches from AP mode to WiFi client mode, you will no longer be able to connect to it directly. The RPi-Tracker will be assigned an IP address by the wireless router, just as a cell phone or computer would.
 
 ![RPi-Tracker WiFi Configuration](http://crumbshare.net/images/rpi-tracker-UI-wifi-client.JPG)
 
@@ -53,9 +53,12 @@ You will need to be able to retrieve the IP address from the router in order to 
 If your device has trouble connecting to the WiFi router, it will get stuck in WiFi client mode. You'll need to switch it back to AP mode using one of the methods listed below.
 
 ## Configuring WiFi Client Mode
-In the *WiFi* tab, click on the *WiFi Client Settings* panel to expand it. You'll need three piece of information to successfully connect the RPi-Tracker to a WiFi router:
-1. The name of hte WiFi hotspot, the SSID.
-2. The password, the PSK.
+In the *WiFi* tab, click on the *WiFi Client Settings* panel to expand it. You will need three piece of information to successfully connect the RPi-Tracker to a WiFi router:
+
+1. The name of the WiFi hotspot (the SSID).
+
+2. The password (the PSK).
+
 3. The encryption type (usually WPA-PSK)
 
 Keep in mind that capital and lower space characters are treated differently. The RPi-Tracker will remember the WiFi settings. If you need to make changes, select the WiFi hotspot name from the *Saved Settings* drop down box.
@@ -64,20 +67,31 @@ After filling out the information, check the *Wireless Client* checkbox to switc
 
 Once the RPi-Tracker reboots, it will attempt to connect to the wireless router. You can access the RPi-Tracker user interace by opening a web browser and navigating to `http://<your ip>`, where `<your ip>` represents the IP address assigned to the RPi-Tracker by the wirless router.
 
-This is the most complicated part of settings up your RPi-Tracker. Once you have successfully setup your device, you will be able to seemlessly switch between AP and WiFi clint modes by checking the appropriate checkbox in the *WiFi* tab and clicking the *Save Settings* button.
+This is the most complicated part of settings up your RPi-Tracker. Once you have successfully setup your device, you will be able to seemlessly switch between AP and WiFi client modes by checking the appropriate checkbox in the *WiFi* tab and clicking the *Save Settings* button.
 
 
 ## Synchronizing with Crumb Share
 With the RPi-Tracker in WiFi client mode, with access to the internet, navigate to the user interface page in your web browser. Open the *Settings* tab. Fill in the *User ID* text box with the User ID that was emailed to you after [signing up for a Crumb Share account](http://crumbshare.net/createaccount). If this is the first time you have added your User ID, you'll need to first click the *Save Settings* button, which will reboot the device. 
 
-Once set up correctly with the User ID, click the *Sync Files* button and the RPi-Traccker will go to work synchronizing with the Crumb Share server. A status window will appear, allowing you to track progress as the device synchronizes. This can take several minutes. A *Sync Complete* message will be displayed when done.
+Once set up correctly with the User ID, click the *Sync Files* button and the RPi-Tracker will go to work synchronizing with the Crumb Share server. A status window will appear, allowing you to track progress as the device synchronizes. This can take several minutes. A *Sync Complete* message will be displayed when done.
 
 
 # Switching Back to AP Mode
-The simplest way to switch the RPi-Tracker back into AP mode is to check the *Access Point* checkbox in the *WiFi* tab, then click the *Save Settings* button to reboot the device. Once the RPi-Tracker moves out of range of its WiFi hotspot, you'll lose the ability to communicate with it. For this reason, it's generally best to leave the device in AP mode unless synchronizing with Crumb Share. When in the field, it's best to check the *Debug* tab in the user interface page to ensure the device is logging data correctly, before setting out on your adventure. 
+The simplest way to switch the RPi-Tracker back into AP mode is to check the *Access Point* checkbox in the *WiFi* tab, then click the *Save Settings* button to reboot the device. Once the RPi-Tracker moves out of range of its WiFi hotspot, you'll lose the ability to communicate with it. For this reason, it's generally best to leave the device in AP mode unless synchronizing with Crumb Share, then switch it back to AP mode when synchronization is complete. 
 
-This section lists the different way to get the RPi-Tracker back into AP mode if using the user interface is not an option.
+When in the field, it's best to check the *Debug* tab in the user interface page to ensure the device is logging data correctly, before setting out on your adventure. 
 
+This section lists the different ways to get the RPi-Tracker back into AP mode if using the user interface is not an option.
+
+## Reset by Power Cycling
+After switching the RPi-Tracker into WiFi client mode, a power cycle counter is created. When accessing the user interface you will be presented with a message as to weather you'd like to permanently keep the settings. If the device is rebooted three times without pressing the 'OK' button on this message, the original AP settings will be restored. 
+
+This makes a convenient way to get the RPi-Tracker back into AP mode. Simply apply power, give the device about 30 seconds to boot up, then disconnect power. Do this three times and the device should go back into AP mode. This is the easiest way to recover if the device gets stuck in WiFi client mode and fails to connect to the WiFi router.
+
+## Reset by Jumper
+
+## Reset with Monitor, Keyboard, and Mouse
+If you have access to a monitor, keyboard, and mouse, it is possible to configure the WiFi using the graphical desktop as illustrated in [this guide](https://www.raspberrypi.org/documentation/configuration/wireless/). The Raspberry Pi has an HDMI port which will work with any HDMI capable monitor. [This mini keyboard with integrated touch pad](http://store.rpiovn.com/index.php/product/gear-head-usb-mini-smart-touch-touchpad-keyboard/) works well on the Raspberry Pi, but a regular USB keyboard and mouse will work as well. 
 
 
 
