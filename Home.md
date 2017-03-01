@@ -103,7 +103,7 @@ To enable this feature, do the following:
 2. Add this line to the file `/boot/config.txt`:
 `device_tree_overlay=overlays/rpi-tracker.dtb`
 
-3. To test the GPIO, run the file `gpio/readGPIO21.js` with node. It will read the pin and display its value on the console. You can toggle the pin state by jumpering GPIO21 to the ground pin (right next to it).
+3. To test the GPIO, run the file `gpio/readGPIO21.js` with node. It will read the pin and display its value on the console. You can toggle the pin state by jumpering GPIO21 to the ground pin (right next to it). Be very careful you don't jumper the wrong end of the header pins, as jumping the other end would fuse the 3.3v line to the 5v line, which would probably destroy your Raspberry Pi.
 
 4. Open the `assets/server_settings.json` file. Set the field `internalPullupConfigured` to "true". Remember to use quotes ("") around true.
 
